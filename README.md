@@ -1,1 +1,1 @@
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=ArcherOfLegend&theme=0)](https://git-wrapped.com/profiles/ArcherOfLegend)
+[![@ArcherOfLegend's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=ArcherOfLegend&theme=0)](https://git-wrapped.com/2026/ArcherOfLegend)
